@@ -1,0 +1,13 @@
+.build/
+.swiftpm/
+dist/
+artifacts/
+DialBar.iconset/
+.DS_Store
+*.app/
+*.dmg
+*.zip
+initial.json
+beforeWrite.json
+earlierWrite.json
+profiles.json
